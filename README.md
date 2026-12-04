@@ -5,7 +5,7 @@ Saves, votes, likes, dislikes and reactions between [Laravel Rust](https://larav
 ## Requirements
 
 - Rust 1.99 or newer
-- `laravel-rust` 0.1, with a database driver enabled
+- `laravel-rust` 0.2, with a database driver enabled
 - Models whose key is an `i64`
 
 ## Installation
