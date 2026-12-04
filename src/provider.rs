@@ -4,6 +4,8 @@ use laravel::foundation::ServiceProvider;
 
 use crate::SocialInteractionsConfig;
 
+laravel::db::migrations!(fn migrations = "database/migrations");
+
 /// Registers the default [`SocialInteractionsConfig`] and the package migrations.
 pub struct SocialInteractionsServiceProvider;
 
@@ -13,7 +15,6 @@ impl ServiceProvider for SocialInteractionsServiceProvider {
     }
 
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
     }
 }
